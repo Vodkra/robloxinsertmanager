@@ -1,0 +1,9 @@
+{
+  "RestrictedWords": [
+    "Nuke",
+    "Nuclear"
+  ],
+  "BlacklistedIDs": [
+    10694662894
+  ]
+}
