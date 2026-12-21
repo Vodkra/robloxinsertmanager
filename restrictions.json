@@ -1,7 +1,8 @@
 {
   "RestrictedWords": [
     "Nuke",
-    "Nuclear"
+    "Nuclear",
+    "Tornado"
   ],
   "BlacklistedIDs": [
     10694662894
